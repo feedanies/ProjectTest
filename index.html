@@ -119,6 +119,144 @@
         </div>
     </main>
 
+    <!-- surusdurende asagida cixan hisse -->
+
+    <div id="drop-bar" class="drop-bar">♥ İzləmə siyahısına əlavə etmək üçün bura burax</div>
+
+    <!-- detail modal -->
+
+    <dialog id="movie-dialog">
+        <div class="dialog-content">
+            <div id="dialog-poster-box" class="dialog-poster-box">
+                <img id="dialog-poster" class="dialog-poster" alt="">
+            </div>
+
+            <div class="dialog-info">
+                <h2 id="dialog-title"></h2>
+                <p id="dialog-meta" class="dialog-meta"></p>
+                <p id="dialog-description" class="dialog-description"></p>
+
+                <div class="dialog-actions">
+                    <button type="button" id="dialog-fav-btn" class="fav-btn-big"></button>
+
+                    <select id="dialog-status" class="dialog-status" hidden>
+                        <option value="planned">🎯 İzləyəcəyəm</option>
+                        <option value="watching">▶️ İzləyirəm</option>
+                        <option value="watched">✅ İzlədim</option>
+                    </select>
+
+                    <button type="button" id="close-dialog-btn">Bağla</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="dialog-trailer" class="trailer-box"></div>
+
+        <!-- rey olan hisse -->
+
+        <section class="reviews">
+            <h3>💬 Rəylər <span id="reviews-avg" class="reviews-avg"></span></h3>
+
+            <form id="review-form" class="review-form" novalidate>
+                <div class="form-row">
+                    <label>
+                        Ad
+                        <input type="text" name="name" placeholder="Adınız" maxlength="30">
+                        <small class="field-error" data-field="name"></small>
+                    </label>
+
+                    <label>
+                        E-poçt
+                        <input type="text" name="email" placeholder="ad@mail.com">
+                        <small class="field-error" data-field="email"></small>
+                    </label>
+                </div>
+
+                <label>
+                    Qiymət
+                    <select name="stars">
+                        <option value="">Seçin</option>
+                        <option value="5">★★★★★ (5)</option>
+                        <option value="4">★★★★ (4)</option>
+                        <option value="3">★★★ (3)</option>
+                        <option value="2">★★ (2)</option>
+                        <option value="1">★ (1)</option>
+                    </select>
+                    <small class="field-error" data-field="stars"></small>
+                </label>
+
+                <label>
+                    Rəy
+                    <textarea name="comment" rows="3" placeholder="Film haqqında fikriniz..."
+                        maxlength="200"></textarea>
+                    <small class="field-error" data-field="comment"></small>
+                </label>
+
+                <div class="form-footer">
+                    <small id="review-success" class="review-success"></small>
+                    <button type="submit" class="primary-btn">Rəyi göndər</button>
+                </div>
+            </form>
+
+            <div id="reviews-list" class="reviews-list"></div>
+        </section>
+    </dialog>
+
+    <!-- film kartinin template'i -->
+
+    <template id="movie-template">
+        <article class="movie-card animate__animated animate__fadeInUp" draggable="true">
+            <div class="poster-box">
+                <img class="poster" alt="">
+                <button class="fav-btn" aria-label="Favorit"></button>
+            </div>
+
+            <div class="movie-body">
+                <h3 class="movie-title"></h3>
+                <div class="movie-footer">
+                    <span class="genre"></span>
+                    <span class="year"></span>
+                    <span class="rating"></span>
+                </div>
+            </div>
+        </article>
+    </template>
+
+
+    <!-- izleme siyahisi kartinin template'i -->
+
+    <template id="watch-template">
+        <article class="watch-card animate__animated animate__fadeIn" draggable="true">
+            <img class="watch-poster" alt="">
+            <div class="watch-info">
+                <h4 class="watch-title"></h4>
+                <span class="watch-meta"></span>
+            </div>
+            <button class="remove-btn" aria-label="Sil">✕</button>
+        </article>
+    </template>
+
+    <!-- son baxilan filmin template'i -->
+
+    <template id="recent-template">
+        <button class="recent-item">
+            <img class="recent-poster" alt="">
+            <span class="recent-title"></span>
+        </button>
+    </template>
+
+    <!-- reyin template'i -->
+
+    <template id="review-template">
+        <article class="review animate__animated animate__fadeIn">
+            <div class="review-head">
+                <strong class="review-name"></strong>
+                <span class="review-stars"></span>
+                <span class="review-date"></span>
+            </div>
+            <p class="review-text"></p>
+        </article>
+    </template>
 
 
 
