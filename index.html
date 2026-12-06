@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineStep - Online Cinema Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+
+<body>
+
+    <main class="container">
+        <header class="header">
+            <div>
+                <h1>🎬 CineStep</h1>
+                <p>Filmləri axtar, kəşf et və öz izləmə siyahını yarat</p>
+            </div>
+
+            <div class="header-actions">
+                <label class="fav-toggle">
+                    <input type="checkbox" id="favorites-only">
+                    ♥ Yalnız siyahımdakılar (<span id="fav-count">0</span>)
+                </label>
+
+                <button id="theme-btn" class="theme-btn"></button>
+            </div>
+        </header>
+
+        <p id="notice" class="notice" hidden></p>
+
+        <!-- Statistika -->
+
+        <section class="statistics">
+            <article class="stat-card">
+                <p>Siyahımdakı filmlər</p>
+                <h2 id="stat-total">0</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>İzlədiklərim</p>
+                <h2 id="stat-watched">0</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>Orta reytinq</p>
+                <h2 id="stat-rating">—</h2>
+            </article>
+
+            <article class="stat-card">
+                <p>Sevimli janr</p>
+                <h2 id="stat-genre">—</h2>
+            </article>
+        </section>
+
+        <!-- Axtarış, filter və sort -->
+
+        <form id="search-form" class="toolbar">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Film adı ilə axtar...">
+                <small id="search-hint" class="hint"></small>
+            </div>
+
+            <select id="genre-select">
+                <option value="all">Bütün janrlar</option>
+            </select>
+
+            <select id="sort-select">
+                <option value="default">Sıralama: standart</option>
+                <option value="rating-desc">Reytinq: yüksəkdən aşağı</option>
+                <option value="rating-asc">Reytinq: aşağıdan yüksəyə</option>
+            </select>
+
+            <button type="submit" class="primary-btn">Axtar</button>
+        </form>
+
+
+
+
+
+
+
+
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
