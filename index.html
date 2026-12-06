@@ -54,7 +54,7 @@
             </article>
         </section>
 
-        <!-- Axtarış, filter və sort -->
+        <!-- axtaris, filter, sort -->
 
         <form id="search-form" class="toolbar">
             <div class="search-box">
@@ -75,14 +75,53 @@
             <button type="submit" class="primary-btn">Axtar</button>
         </form>
 
+        <!-- izleme siyahisi (kanban, drag & drop) -->
 
+        <section class="watchlist">
+            <h2>📋 İzləmə siyahım</h2>
+            <p class="watchlist-hint">Film kartını sütunlardan birinə sürüşdür və ya ♡ düyməsinə bas</p>
 
+            <div class="board">
+                <section class="column" data-status="planned">
+                    <h3>🎯 İzləyəcəyəm <span class="column-count">0</span></h3>
+                    <div class="watch-list"></div>
+                </section>
 
+                <section class="column" data-status="watching">
+                    <h3>▶️ İzləyirəm <span class="column-count">0</span></h3>
+                    <div class="watch-list"></div>
+                </section>
 
+                <section class="column" data-status="watched">
+                    <h3>✅ İzlədim <span class="column-count">0</span></h3>
+                    <div class="watch-list"></div>
+                </section>
+            </div>
+        </section>
 
+        <!-- son baxilan filmler -->
 
+        <section id="recent-section" class="recent" hidden>
+            <h2>🕒 Son baxılanlar</h2>
+            <div id="recent-list" class="recent-list"></div>
+        </section>
 
+        <!-- loading / error / film tapilmadi -->
+
+        <p id="status" class="status" hidden></p>
+
+        <!-- film kartlari -->
+
+        <section id="movie-list" class="movie-list"></section>
+
+        <div class="load-more-box">
+            <button id="load-more-btn" class="primary-btn" hidden>Daha çox göstər</button>
+        </div>
     </main>
+
+
+
+
 
     <script src="index.js"></script>
 </body>
