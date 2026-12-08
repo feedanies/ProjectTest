@@ -9,12 +9,6 @@ const PAGE_SIZE = 8;
 const RECENT_LIMIT = 5;
 const REVIEW_LIMIT = 20;
 
-const STATUS_NAMES = {
-  planned: "İzləyəcəyəm",
-  watching: "İzləyirəm",
-  watched: "İzlədim"
-};
-
 // regex
 
 const INVALID_SEARCH = /[<>{}[\]\\|^~`@#$%*=+]/;
@@ -1002,8 +996,8 @@ function validateReview(data) {
 
   const comment = data.comment.trim();
 
-  if (comment.length < 10) {
-    errors.comment = "Rəy ən azı 10 simvol olmalıdır";
+  if (comment.length < 2) {
+    errors.comment = "Rəy ən azı 2 simvol olmalıdır";
   } else if (comment.length > 200) {
     errors.comment = "Rəy 200 simvoldan uzun ola bilməz";
   }
