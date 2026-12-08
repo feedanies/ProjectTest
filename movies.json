@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "year": 2010,
+    "genre": "Sci-Fi",
+    "rating": 8.8,
+    "poster": "https://picsum.photos/seed/cinema1/300/450",
+    "description": "Yuxuların içinə girib fikir oğurlayan bir qrup insanın ən çətin tapşırığı: kiminsə şüuruna yeni fikir yerləşdirmək."
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "genre": "Action",
+    "rating": 9.0,
+    "poster": "https://picsum.photos/seed/cinema2/300/450",
+    "description": "Betmen Qotem şəhərini xaosa sürükləyən Cokerlə üz-üzə gəlir."
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "year": 2014,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "poster": "https://picsum.photos/seed/cinema3/300/450",
+    "description": "Yer kürəsi məhv olmaq üzrədir və bir qrup astronavt insanlıq üçün yeni ev axtarmaq üçün qurd dəliyindən keçir."
+  },
+  {
+    "id": 4,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 9.3,
+    "poster": "https://picsum.photos/seed/cinema4/300/450",
+    "description": "Günahsız yerə həbs olunan bankir illər boyu ümidini itirmədən azadlığa yol axtarır."
+  },
+  {
+    "id": 5,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 8.8,
+    "poster": "https://picsum.photos/seed/cinema5/300/450",
+    "description": "Sadə ürəkli Forrestin həyatı Amerikanın bir neçə onillik tarixindən keçir."
+  },
+  {
+    "id": 6,
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "genre": "Comedy",
+    "rating": 8.1,
+    "poster": "https://picsum.photos/seed/cinema6/300/450",
+    "description": "Məşhur otelin konsyerji və onun gənc köməkçisi oğurlanmış rəsm ətrafında macəraya düşürlər."
+  },
+  {
+    "id": 7,
+    "title": "The Intouchables",
+    "year": 2011,
+    "genre": "Comedy",
+    "rating": 8.5,
+    "poster": "https://picsum.photos/seed/cinema7/300/450",
+    "description": "Varlı, iflic bir adamla onun gözlənilməz baxıcısı arasında yaranan dostluq."
+  },
+  {
+    "id": 8,
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "genre": "Action",
+    "rating": 8.1,
+    "poster": "https://picsum.photos/seed/cinema8/300/450",
+    "description": "Səhrada qurulmuş post-apokaliptik dünyada nəfəskəsən qaçış və təqib."
+  },
+  {
+    "id": 9,
+    "title": "Gladiator",
+    "year": 2000,
+    "genre": "Action",
+    "rating": 8.5,
+    "poster": "https://picsum.photos/seed/cinema9/300/450",
+    "description": "Xəyanətə uğrayan Roma generalı qladiator kimi intiqam yoluna çıxır."
+  },
+  {
+    "id": 10,
+    "title": "Toy Story",
+    "year": 1995,
+    "genre": "Animation",
+    "rating": 8.3,
+    "poster": "https://picsum.photos/seed/cinema10/300/450",
+    "description": "Uşaq otağındakı oyuncaqlar canlanır və yeni gələn kosmonavt oyuncağı ilə rəqabət başlayır."
+  },
+  {
+    "id": 11,
+    "title": "Spirited Away",
+    "year": 2001,
+    "genre": "Animation",
+    "rating": 8.6,
+    "poster": "https://picsum.photos/seed/cinema11/300/450",
+    "description": "Kiçik qız ruhlar dünyasına düşür və valideynlərini xilas etmək üçün yol axtarır."
+  },
+  {
+    "id": 12,
+    "title": "Up",
+    "year": 2009,
+    "genre": "Animation",
+    "rating": 8.3,
+    "poster": "https://picsum.photos/seed/cinema12/300/450",
+    "description": "Yaşlı adam evinə minlərlə şar bağlayıb xəyalındakı səyahətə çıxır."
+  },
+  {
+    "id": 13,
+    "title": "Se7en",
+    "year": 1995,
+    "genre": "Thriller",
+    "rating": 8.6,
+    "poster": "https://picsum.photos/seed/cinema13/300/450",
+    "description": "İki detektiv yeddi ölümcül günaha əsaslanan cinayətlərin izinə düşür."
+  },
+  {
+    "id": 14,
+    "title": "Parasite",
+    "year": 2019,
+    "genre": "Thriller",
+    "rating": 8.5,
+    "poster": "https://picsum.photos/seed/cinema14/300/450",
+    "description": "Kasıb bir ailə zəngin ailənin evinə yavaş-yavaş yerləşir, lakin hər şey planlaşdırıldığı kimi getmir."
+  },
+  {
+    "id": 15,
+    "title": "The Matrix",
+    "year": 1999,
+    "genre": "Sci-Fi",
+    "rating": 8.7,
+    "poster": "https://picsum.photos/seed/cinema15/300/450",
+    "description": "Proqramçı Neo yaşadığı dünyanın əslində kompüter simulyasiyası olduğunu öyrənir."
+  },
+  {
+    "id": 16,
+    "title": "Home Alone",
+    "year": 1990,
+    "genre": "Comedy",
+    "rating": 7.7,
+    "poster": "https://picsum.photos/seed/cinema16/300/450",
+    "description": "Evdə tək qalan kiçik Kevin evi oğrulardan ağıllı tələlərlə qoruyur."
+  },
+  {
+    "id": 17,
+    "title": "Titanic",
+    "year": 1997,
+    "genre": "Drama",
+    "rating": 7.9,
+    "poster": "https://picsum.photos/seed/cinema17/300/450",
+    "description": "Məşhur gəmidə fərqli təbəqələrdən olan iki gəncin sevgi hekayəsi."
+  },
+  {
+    "id": 18,
+    "title": "John Wick",
+    "year": 2014,
+    "genre": "Action",
+    "rating": 7.4,
+    "poster": "https://picsum.photos/seed/cinema18/300/450",
+    "description": "Təqaüdə çıxmış muzdlu qatil itirdiklərinin intiqamını almaq üçün geri qayıdır."
+  }
+]
